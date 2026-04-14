@@ -1,0 +1,7 @@
+C:\Users\User\Documents\suli\cica\szallodaifoglalasirencer\c#\SzallodaFoglalas\SzallodaFoglalas\bin\Debug\SzallodaFoglalas.exe.config
+C:\Users\User\Documents\suli\cica\szallodaifoglalasirencer\c#\SzallodaFoglalas\SzallodaFoglalas\bin\Debug\SzallodaFoglalas.exe
+C:\Users\User\Documents\suli\cica\szallodaifoglalasirencer\c#\SzallodaFoglalas\SzallodaFoglalas\bin\Debug\SzallodaFoglalas.pdb
+C:\Users\User\Documents\suli\cica\szallodaifoglalasirencer\c#\SzallodaFoglalas\SzallodaFoglalas\obj\Debug\SzallodaFoglalas.csproj.AssemblyReference.cache
+C:\Users\User\Documents\suli\cica\szallodaifoglalasirencer\c#\SzallodaFoglalas\SzallodaFoglalas\obj\Debug\SzallodaFoglalas.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\suli\cica\szallodaifoglalasirencer\c#\SzallodaFoglalas\SzallodaFoglalas\obj\Debug\SzallodaFoglalas.exe
+C:\Users\User\Documents\suli\cica\szallodaifoglalasirencer\c#\SzallodaFoglalas\SzallodaFoglalas\obj\Debug\SzallodaFoglalas.pdb

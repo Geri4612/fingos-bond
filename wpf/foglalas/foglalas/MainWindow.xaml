@@ -1,0 +1,54 @@
+﻿<Window x:Class="SzallodaFoglalas.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Szállodai rendszer" Height="600" Width="900">
+
+    <TabControl>
+
+        <TabItem Header="Foglalások">
+            <Grid>
+                <DataGrid x:Name="dgFoglalasok" AutoGenerateColumns="True"
+                          SelectionChanged="dgFoglalasok_SelectionChanged"/>
+
+                <StackPanel VerticalAlignment="Bottom">
+                    <TextBox x:Name="txtSzobaSzam"/>
+                    <TextBox x:Name="txtVendegNeve"/>
+                    <DatePicker x:Name="dpErkezes"/>
+                    <DatePicker x:Name="dpTavozas"/>
+                    <TextBox x:Name="txtAr"/>
+
+                    <Button Content="Új" Click="btnUj_Click"/>
+                    <Button Content="Módosít" Click="btnModosit_Click"/>
+                    <Button Content="Töröl" Click="btnTorol_Click"/>
+                </StackPanel>
+            </Grid>
+        </TabItem>
+
+        <TabItem Header="Szabad szobák">
+            <StackPanel>
+                <DatePicker x:Name="dpKeresErkezes"/>
+                <DatePicker x:Name="dpKeresTavozas"/>
+                <Button Content="Keres" Click="btnKeresSzabad_Click"/>
+                <ListBox x:Name="lbSzabadSzobak"/>
+            </StackPanel>
+        </TabItem>
+
+        <TabItem Header="Számla">
+            <StackPanel>
+                <ComboBox x:Name="cbFoglalasok"/>
+                <Button Content="Számla" Click="btnSzamla_Click"/>
+                <TextBlock x:Name="tbSzamla"/>
+            </StackPanel>
+        </TabItem>
+
+        <TabItem Header="Kihasználtság">
+            <StackPanel>
+                <DatePicker x:Name="dpKihaszKezdo"/>
+                <DatePicker x:Name="dpKihaszVeg"/>
+                <Button Content="Számol" Click="btnKihasznaltsag_Click"/>
+                <DataGrid x:Name="dgKihasznaltsag"/>
+            </StackPanel>
+        </TabItem>
+
+    </TabControl>
+</Window>
